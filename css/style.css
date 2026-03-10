@@ -1,0 +1,59 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: #1E293B;
+    gap: 30px;
+    padding-top: 50px ;
+}
+
+
+button{
+    font-size: 20px;
+    padding: 10px 12px;
+    border: 2px solid #ceb642;
+    color: #ceb642;
+    background-color: transparent;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+table{
+    border-collapse: collapse;
+    /*  */
+    color: white;
+}
+
+th{
+    background-color: #242e3c;
+}
+
+th, td {
+  padding: 8px;
+}
+td {
+  text-align:center;
+}
+
+tr:nth-child(even) {
+  background-color: #707a88;
+}
+
+#ut{
+    display: none;
+}
+#pt{
+    display: none;
+}
+
+#pt td {
+  text-align:start;
+}

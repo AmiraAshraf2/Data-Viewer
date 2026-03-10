@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Viewer</title>
+    <link rel="icon" type="image/x-icon" href="/images/laptop-code-solid.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div>
+        <button onclick="handleUsers()">Users</button>
+        <button onclick="handlePosts()">Posts</button>
+    </div>
+
+    <table id="ut">
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+        </tr>
+        <tbody id="userT">
+
+        </tbody>
+    </table>
+    <table id="pt">
+        <tr>
+            <th>userId</th>
+            <th>id</th>
+            <th>title</th>
+            <th>body</th>
+        </tr>
+        <tbody id="postT">
+
+        </tbody>
+    </table>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
